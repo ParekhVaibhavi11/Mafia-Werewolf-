@@ -1,5 +1,3 @@
-// backend/src/config/db.js
-
 const { Pool } = require("pg");
 require("dotenv").config();
 
@@ -12,7 +10,7 @@ const pool = new Pool({
 });
 
 pool.on("connect", () => {
-  console.log("✅ Connected to PostgreSQL Database");
+  console.log("✅ Connected to PostgreSQL");
 });
 
 pool.on("error", (err) => {
